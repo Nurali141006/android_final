@@ -1,0 +1,74 @@
+name: narxoz_courier
+description: "Clothing Courier — delivery app for Clothing Store couriers (Provider, REST API, maps, GPS, camera)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management
+  provider: ^6.1.2
+  # Navigation + deep links
+  go_router: ^18.2.0
+  # Networking
+  http: ^1.2.2
+  # Local storage
+  shared_preferences: ^2.3.2
+  flutter_secure_storage: ^11.2.0
+  # Native splash (preserve/remove is called from main)
+  flutter_native_splash: ^2.4.1
+  # Map (OpenStreetMap tiles, no API key) + coordinates
+  flutter_map: ^8.4.0
+  latlong2: ^0.10.1
+  # Courier GPS position
+  geolocator: ^14.2.0
+  # Proof-of-delivery photo, saved to the documents folder
+  image_picker: ^1.2.4
+  path_provider: ^2.1.6
+  path: ^1.9.0
+  # Call the customer, open the route in Google Maps
+  url_launcher: ^6.3.3
+  # "New order" notifications
+  flutter_local_notifications: ^23.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_native_splash:
+  color: "#3F51B5"
+  image: assets/images/splash_logo.png
+  color_dark: "#3F51B5"
+  image_dark: assets/images/splash_logo.png
+  android_12:
+    color: "#3F51B5"
+    image: assets/images/splash_logo.png
+    color_dark: "#3F51B5"
+    image_dark: assets/images/splash_logo.png
+  web: false
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#3F51B5"
+  adaptive_icon_foreground: "assets/images/app_icon_foreground.png"
+  remove_alpha_ios: true
+  web:
+    generate: false
+  windows:
+    generate: false
