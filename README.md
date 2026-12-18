@@ -6,6 +6,12 @@ A courier signs in, starts a shift, picks an order from the list or the map, acc
 
 > The app's interface is in Russian, like the shop app.
 
+## Screenshots
+
+| Orders | Order | Delivery | Dark theme |
+|---|---|---|---|
+| ![](docs/screenshots/orders.png) | ![](docs/screenshots/order.png) | ![](docs/screenshots/delivery.png) | ![](docs/screenshots/dark.png) |
+
 | | |
 |---|---|
 | **API** | [DummyJSON](https://dummyjson.com/docs): `/carts` (orders), `/products` (store catalog), `/users` (customers), `/carts/{id}`, `/users/{id}`, `/auth/login` |
